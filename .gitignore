@@ -1,0 +1,22 @@
+
+# Dependencias
+node_modules/
+chichos-kids-app/node_modules/
+
+# Archivos generados
+dist/
+chichos-kids-app/platforms/
+chichos-kids-app/plugins/
+
+# Archivos privados y credenciales
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

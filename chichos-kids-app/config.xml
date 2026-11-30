@@ -1,0 +1,30 @@
+
+<?xml version='1.0' encoding='utf-8'?>
+<widget
+    id="cl.chichoskids.app"
+    version="1.0.0"
+    xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0">
+
+    <name>Chicho's Kids</name>
+
+    <description>
+        Aplicacion de Chicho's Kids para conocer juegos,
+        promociones y solicitar reservas para eventos.
+    </description>
+
+    <author email="contacto@chichoskids.cl">
+        Chicho's Kids
+    </author>
+
+    <content src="index.html" />
+
+    <access origin="*" />
+
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+
+    <preference name="Orientation" value="portrait" />
+    <preference name="AndroidXEnabled" value="true" />
+
+</widget>
